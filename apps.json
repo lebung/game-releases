@@ -1,0 +1,41 @@
+{
+  "name": "Thunder Squadron",
+  "identifier": "io.github.lebung.game-releases",
+  "subtitle": "Bản cài và cập nhật",
+  "iconURL": "https://lebung.github.io/game-releases/icon.png",
+  "website": "https://lebung.github.io/game-releases",
+  "tintColor": "#FFC24A",
+  "apps": [
+    {
+      "name": "Thunder Squadron",
+      "bundleIdentifier": "com.lebung.thundersquadron",
+      "developerName": "lebung",
+      "subtitle": "Jet Air Combat",
+      "localizedDescription": "Không chiến phản lực 3D: 6 tiêm kích, 13 skin, 7 nhiệm vụ, tên lửa khoá mục tiêu, mồi nhiệt, SAM, kill-cam.",
+      "iconURL": "https://lebung.github.io/game-releases/icon.png",
+      "tintColor": "#FFC24A",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "5",
+          "date": "2026-12-10T05:15:14Z",
+          "localizedDescription": "Bản 1.0.5 (ee0012c)",
+          "downloadURL": "https://lebung.github.io/game-releases/ThunderSquadron-5.ipa",
+          "size": 2197764,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.0.5",
+      "versionDate": "2026-12-10T05:15:14Z",
+      "versionDescription": "Bản 1.0.5 (ee0012c)",
+      "downloadURL": "https://lebung.github.io/game-releases/ThunderSquadron-5.ipa",
+      "size": 2197764,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
