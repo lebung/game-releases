@@ -17,20 +17,20 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0.18",
-          "buildVersion": "18",
-          "date": "2026-12-10T12:06:54Z",
-          "localizedDescription": "Bản 1.0.18 (3023592)",
-          "downloadURL": "https://lebung.github.io/game-releases/ThunderSquadron-18.ipa",
-          "size": 2306187,
+          "version": "1.0.19",
+          "buildVersion": "19",
+          "date": "2026-12-10T14:40:28Z",
+          "localizedDescription": "Bản 1.0.19 (5a29c70)",
+          "downloadURL": "https://lebung.github.io/game-releases/ThunderSquadron-19.ipa",
+          "size": 2306569,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.0.18",
-      "versionDate": "2026-12-10T12:06:54Z",
-      "versionDescription": "Bản 1.0.18 (3023592)",
-      "downloadURL": "https://lebung.github.io/game-releases/ThunderSquadron-18.ipa",
-      "size": 2306187,
+      "version": "1.0.19",
+      "versionDate": "2026-12-10T14:40:28Z",
+      "versionDescription": "Bản 1.0.19 (5a29c70)",
+      "downloadURL": "https://lebung.github.io/game-releases/ThunderSquadron-19.ipa",
+      "size": 2306569,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
